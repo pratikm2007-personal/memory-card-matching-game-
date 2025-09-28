@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match Challenge</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Inter font from Google Fonts -->
+    <link href="https://fonts.fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Memory Match Challenge</h1>
+
+        <div class="controls">
+            <div class="stat-item">
+                <span id="moves-label">Moves</span>
+                <span id="moves-count">0</span>
+            </div>
+            <div class="stat-item">
+                <span id="timer-label">Time</span>
+                <span id="timer-value">0:00</span>
+            </div>
+        </div>
+
+        <div class="message-board" id="message-board">Click "Start Game" to begin the matching!</div>
+
+        <div id="game-grid">
+            <!-- Cards will be generated here by JavaScript -->
+        </div>
+
+        <div class="game-controls">
+            <button class="btn-reset" id="reset-button">Start Game</button>
+        </div>
+    </div>
+
+    <!-- Win Modal -->
+    <div id="win-modal" class="modal">
+        <div class="modal-content">
+            <h2>🎉 Victory! 🎉</h2>
+            <p>You completed the match in <strong id="final-time"></strong> and <strong id="final-moves"></strong> moves.</p>
+            <button class="btn-reset" onclick="closeModal()">Play Again</button>
+        </div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
+
